@@ -1,16 +1,13 @@
-## Hi there 👋
+##Creative Introduction
 
-<!--
-**Anwesha0512/Anwesha0512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#include <iostream>
+using namespace std;
+int main()
+{
+  cout<<"\n Hello everyone"<<endl;
+  cout<<"\n I am Anwesha Singh"<<endl;
+  cout<<"\n I am pursuing my degree in Integrated M.Tech in AI"<<endl;
+  cout<<"\n I will graduate in the year 2030"<<endl;
+  cout<<"\n I aspire to learn a lot of skills that will place me in a position to replace 5 other empolyees with just one me"<<endl;
+}
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
